@@ -109,7 +109,7 @@
         "items": [
           "Une seule base SQLite, dans /app/data : comptes, préférences synchronisées et réglages de l’instance.",
           "Les mots de passe sont hachés avec bcrypt.",
-          "Le mot de passe API de FreshRSS n’est jamais enregistré : FriRSS garde seulement le jeton de connexion, chiffré en AES-256-GCM, et ne l’envoie jamais au navigateur.",
+          "Le mot de passe API de FreshRSS n’est jamais enregistré : FriRSS garde seulement le jeton de connexion, chiffré en AES-256-GCM, et ne l’envoie jamais au navigateur. Il en va de même pour le jeton Instapaper d’un utilisateur qui en connecte un.",
           "Vos articles restent dans FreshRSS. Sans Redis, le texte des articles extraits n’est pas conservé."
         ]
       },
@@ -237,7 +237,7 @@
           },
           {
             "name": "FRIRSS_PROXY_RATE_LIMIT",
-            "text": "Requêtes par compte et par minute, un seul budget pour le proxy, l’extraction d’articles et l’IA. 0 retire la limite.",
+            "text": "Requêtes par compte et par minute, un seul budget pour le proxy, l’extraction d’articles, l’IA et Instapaper. 0 retire la limite.",
             "default": "600"
           },
           {

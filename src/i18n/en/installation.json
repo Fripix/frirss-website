@@ -109,7 +109,7 @@
         "items": [
           "A single SQLite database, in /app/data: accounts, synced preferences and instance settings.",
           "Passwords are hashed with bcrypt.",
-          "Your FreshRSS API password is never saved: FriRSS keeps only the login token, encrypted with AES-256-GCM, and never sends it to the browser.",
+          "Your FreshRSS API password is never saved: FriRSS keeps only the login token, encrypted with AES-256-GCM, and never sends it to the browser. The same goes for the Instapaper token of a user who connects one.",
           "Your articles stay in FreshRSS. Without Redis, the text of extracted articles is not kept."
         ]
       },
@@ -237,7 +237,7 @@
           },
           {
             "name": "FRIRSS_PROXY_RATE_LIMIT",
-            "text": "Requests per account per minute, one budget shared by the proxy, article extraction and AI. 0 removes the limit.",
+            "text": "Requests per account per minute, one budget shared by the proxy, article extraction, AI and Instapaper. 0 removes the limit.",
             "default": "600"
           },
           {
