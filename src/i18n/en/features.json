@@ -16,7 +16,7 @@
         },
         {
           "title": "Keep the good ones",
-          "text": "Favorites, read-later, categories and colored, nested labels keep your reading organized. Their counters show the total, the unread count or both; unread counts on labels need FreshRSS 1.26 or later. Search within the current view, including articles already read."
+          "text": "Favorites, read-later, categories and colored, nested labels keep your reading organized. Their counters show the total, the unread count or both; unread counts on labels need FreshRSS 1.26 or later. Search within the current view, including articles already read. Send an article to Instapaper in one click or with the i key, using your own token."
         },
         {
           "title": "Stay on the keyboard",

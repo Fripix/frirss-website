@@ -126,6 +126,7 @@
           "Vers votre serveur FreshRSS : toujours, c’est le rôle de FriRSS.",
           "Vers les sites des articles : seulement si l’article complet est activé. Il est désactivé par défaut.",
           "Vers un fournisseur d’IA : seulement si l’administrateur l’active. Le titre et le texte de l’article lui sont envoyés.",
+          "Vers Instapaper : seulement pour l’utilisateur qui y connecte son propre jeton. Quand il enregistre un article, son adresse, sans marqueurs de suivi, et son titre sont envoyés.",
           "Vers votre fournisseur de connexion unique (SSO) : seulement si l’administrateur l’active.",
           "Les images des articles sont chargées par le navigateur depuis leur site, comme dans tout lecteur RSS."
         ]
