@@ -107,7 +107,7 @@
       {
         "title": "Sur votre serveur",
         "items": [
-          "Une seule base SQLite, dans /app/data : comptes, préférences synchronisées et réglages de l’instance.",
+          "Une seule base SQLite, dans /app/data : comptes, préférences synchronisées, réglages de l’instance et icônes des flux, partagées par tous vos appareils (64 Mo au plus).",
           "Les mots de passe sont hachés avec bcrypt.",
           "Le mot de passe API de FreshRSS n’est jamais enregistré : FriRSS garde seulement le jeton de connexion, chiffré en AES-256-GCM, et ne l’envoie jamais au navigateur. Il en va de même pour le jeton Instapaper d’un utilisateur qui en connecte un.",
           "Vos articles restent dans FreshRSS. Sans Redis, le texte des articles extraits n’est pas conservé."
@@ -116,7 +116,7 @@
       {
         "title": "Dans votre navigateur",
         "items": [
-          "La session, les préférences propres à cet écran et les icônes des flux.",
+          "La session, les préférences propres à cet écran et une copie des icônes des flux.",
           "Les articles et les images préparés pour la lecture hors ligne, que vous pouvez vider à tout moment."
         ]
       },
