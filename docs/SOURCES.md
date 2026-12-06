@@ -7,6 +7,10 @@
 - Les anciennes captures (`desktop.png`, `mobile-pwa.png`, `tablet.png`, `demo-*.png`) ont été retirées de `src/assets/` ; elles restent dans l’historique Git. Les sections ci-dessous documentent leur origine.
 - Cartes de partage `public/assets/og-*.png` : rendues depuis le hero de l’accueil par `npm run social:images`.
 
+## Référence produit v1.11.3 — 6 décembre 2026
+
+Revue guidée par `npm run sync:check -- --ref v1.11.3` contre la référence v1.11.2 : `CHANGELOG.md` (1.11.3), `docs/FEATURES.md` (« Toutes les étiquettes », « Volet de lecture »), README › Features. Ajouts : carte « Gardez ce qui compte » : un clic sur « Étiquettes » réunit tous les articles étiquetés dans une seule liste ; rendu du volet de lecture : l’icône du flux devant la source (pastille-lettre de la liste, issue #38). Autres sections signalées (vue agrégée d’une catégorie, résumés et traductions par IA) : détails internes et correctif de changement de compte, rien d’autre à présenter. Installer : README › Features ne change que la ligne des étiquettes, aucune variable. Langues : inchangées. Version vérifiée : 1.11.3.
+
 ## Référence produit v1.11.2 — 2 décembre 2026
 
 Revue guidée par `npm run sync:check -- --ref v1.11.2` contre la référence v1.11.1 : `CHANGELOG.md` (1.11.2), `docs/FEATURES.md` (« Icônes des flux, gardées par le serveur », « Stockage du navigateur plein ou refusé », pictogrammes redessinés), `SECURITY.md`. Rendus : pictogrammes « Standard » (deux articles, titre et résumé plus court) et « Barre des serveurs » (deux serveurs empilés) repris de FriRSS dans la barre de la liste. Installer › Vie privée : la base de /app/data garde aussi les icônes des flux, partagées par tous les appareils (64 Mo au plus) ; le navigateur n’en garde qu’une copie. Autres sections signalées (connexion, barre latérale, formats, raccourcis cliquables, recherche, volet de lecture, accessibilité, thèmes, Préférences, administration, routes) : correctifs, gestes et mouvement, rien d’autre à présenter ; `themeStore.ts` : couleurs des thèmes inchangées (seules les icônes éteintes du thème Contraste élevé, absentes des rendus). Langues : inchangées. Version vérifiée : 1.11.2.

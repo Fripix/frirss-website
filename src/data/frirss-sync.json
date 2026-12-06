@@ -1,7 +1,7 @@
 {
   "note": "FriRSS state the site was last reviewed against. Written by scripts/sync-check.mjs --accept; do not edit by hand.",
-  "version": "1.11.2",
-  "ref": "v1.11.2",
+  "version": "1.11.3",
+  "ref": "v1.11.3",
   "sections": {
     "docs/FEATURES.md": {
       "Architecture en bref": "db7327cd57cb",
@@ -29,9 +29,10 @@
       "Liste d'articles › Marquer lu au défilement": "605c41ece1a3",
       "Liste d'articles › Marquer tout comme lu": "152df2e14fb0",
       "Liste d'articles › Recherche": "5a708dc88e10",
-      "Liste d'articles › Vue agrégée d'une catégorie": "654b6451ab87",
-      "Volet de lecture": "69795ee7cdb6",
-      "Volet de lecture › Résumés et traductions par IA": "e8189764b625",
+      "Liste d'articles › Vue agrégée d'une catégorie": "60f135228f12",
+      "Liste d'articles › Toutes les étiquettes": "8eb0d436d133",
+      "Volet de lecture": "5868c342f4f1",
+      "Volet de lecture › Résumés et traductions par IA": "03ff04b44da4",
       "Volet de lecture › Extraction du contenu complet": "07fd3b372d74",
       "Volet de lecture › Vidéos YouTube intégrées": "c87eda7eeee9",
       "Volet de lecture › Enregistrer sur Instapaper": "72a74c52f043",
@@ -76,7 +77,7 @@
       "Website": "8b8040c9018d",
       "Live demo": "34435bd218ec",
       "About": "3ebcf00c84a5",
-      "Features": "43db2d01535c",
+      "Features": "6c1bdfc4069a",
       "Installation": "3b9f3806b8be",
       "Configuration": "2e6fd1d890cd",
       "Security": "e7ab1b2948fc",

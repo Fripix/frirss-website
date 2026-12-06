@@ -34,6 +34,14 @@ const {
 const lead = t.reader.articles[0];
 const tr = translation;
 const meta = tr ? t.reader.article.meta.replace(/L[ée]a Martin/, tr.author) : t.reader.article.meta;
+// The feed icon in front of the source, as FriRSS shows it since 1.11.3 (#38):
+// same letter avatar and colour as the article list.
+const metaSource = tr ? tr.source : lead.source;
+const metaFav =
+  Math.max(
+    0,
+    t.reader.categories.flatMap((c) => c.feeds).findIndex((f) => f.name === metaSource),
+  ) % 6;
 ---
 
 <div class:list={['fr-read', { 'fr-read--focus': focus }]} inert>
@@ -102,7 +110,10 @@ const meta = tr ? t.reader.article.meta.replace(/L[ée]a Martin/, tr.author) : t
   )}
   <article class="fr-article">
     <p class="fr-article-meta">
-      <span>{tr ? tr.source : lead.source}</span>
+      <span class={`fr-favicon fr-fav-${metaFav}`} aria-hidden="true">
+        {metaSource.charAt(0)}
+      </span>
+      <span>{metaSource}</span>
       <i>·</i>
       {meta}
       <em>
