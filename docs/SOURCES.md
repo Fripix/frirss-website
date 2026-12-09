@@ -7,6 +7,10 @@
 - Les anciennes captures (`desktop.png`, `mobile-pwa.png`, `tablet.png`, `demo-*.png`) ont été retirées de `src/assets/` ; elles restent dans l’historique Git. Les sections ci-dessous documentent leur origine.
 - Cartes de partage `public/assets/og-*.png` : rendues depuis le hero de l’accueil par `npm run social:images`.
 
+## Référence produit v1.11.4 — 9 décembre 2026
+
+Revue guidée par `npm run sync:check -- --ref v1.11.4` contre la référence v1.11.3 : `CHANGELOG.md` (1.11.4), `docs/FEATURES.md` (« Taille des cartes de la grille », « Taille des vignettes de la liste », « Colonne de lecture limitée », « Volet de lecture », « nginx »). Release de correctifs et de finitions : images déformées (issue #39), titre de « Toutes les étiquettes », légendes et titres dans l’article, petits logos dans les vignettes, lignes d’attente de la liste, libellé « Mode Focus (article seul) », message de démarrage pour une config nginx personnalisée. Rien de nouveau à présenter ; les rendus ne montrent ni légende, ni petit logo, ni chargement, et le mode Focus y reste décrit avec les réglages par défaut (article sur toute la largeur). Installer : aucune variable. Langues : inchangées. Version vérifiée : 1.11.4.
+
 ## Référence produit v1.11.3 — 6 décembre 2026
 
 Revue guidée par `npm run sync:check -- --ref v1.11.3` contre la référence v1.11.2 : `CHANGELOG.md` (1.11.3), `docs/FEATURES.md` (« Toutes les étiquettes », « Volet de lecture »), README › Features. Ajouts : carte « Gardez ce qui compte » : un clic sur « Étiquettes » réunit tous les articles étiquetés dans une seule liste ; rendu du volet de lecture : l’icône du flux devant la source (pastille-lettre de la liste, issue #38). Autres sections signalées (vue agrégée d’une catégorie, résumés et traductions par IA) : détails internes et correctif de changement de compte, rien d’autre à présenter. Installer : README › Features ne change que la ligne des étiquettes, aucune variable. Langues : inchangées. Version vérifiée : 1.11.3.

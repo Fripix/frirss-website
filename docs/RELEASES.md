@@ -58,3 +58,5 @@ Le 30 novembre 2026, contre la 1.11.1 (après le tag) : une nouvelle section de 
 Le 2 décembre 2026, contre la 1.11.2 (après le tag) : treize sections de `FEATURES.md` modifiées (icônes des flux gardées par le serveur, stockage du navigateur plein, gestes, pictogrammes redessinés) et `themeStore.ts` (couleurs inchangées). Deux pictogrammes des rendus et la page Installer revus pour **v1.11.2** (détail dans `docs/SOURCES.md`), puis référence enregistrée sur v1.11.2.
 
 Le 6 décembre 2026, contre la 1.11.3 (après le tag) : une nouvelle section de `FEATURES.md` (Toutes les étiquettes), trois sections modifiées et la section Features du README. Carte « Gardez ce qui compte » et rendu du volet de lecture (icône du flux) revus pour **v1.11.3** (détail dans `docs/SOURCES.md`), puis référence enregistrée sur v1.11.3.
+
+Le 9 décembre 2026, contre la 1.11.4 (après le tag) : cinq sections de `FEATURES.md` modifiées (finitions de la liste, de l’article et des Préférences, message de démarrage pour une config nginx personnalisée). Rien à présenter de plus ; version vérifiée passée à **v1.11.4** (détail dans `docs/SOURCES.md`), puis référence enregistrée sur v1.11.4.
