@@ -1,8 +1,8 @@
 export const site = {
   name: 'FriRSS',
   slogan: 'Your FriRSS, your rules.',
-  verifiedVersion: '1.11.4',
-  verifiedOn: '2026-12-09',
+  verifiedVersion: '1.12.0',
+  verifiedOn: '2026-12-28',
   links: {
     github: 'https://github.com/Fripix/Frirss',
     demo: 'https://frirss.fripix.ch/',

@@ -150,6 +150,7 @@
     "moreTitle": "Elsewhere in Preferences",
     "more": [
       "Article order, newest or oldest first, feed by feed",
+      "Sorting by date received or date published",
       "A layout of its own for each feed",
       "The view at launch: last view, All feeds or Unread",
       "Mark as read on scroll",
@@ -159,6 +160,7 @@
       "Your instance’s name and logo",
       "Customisable keyboard shortcuts",
       "Save to Instapaper, with your own token",
+      "AI summary instructions, written by the administrator for each account",
       "The interface in ten languages",
       "Counters for Favorites, Read later and labels: total, unread or both"
     ]

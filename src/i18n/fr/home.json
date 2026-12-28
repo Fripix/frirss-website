@@ -150,6 +150,7 @@
     "moreTitle": "Et ailleurs dans les Préférences",
     "more": [
       "L’ordre des articles, du plus récent ou du plus ancien, flux par flux",
+      "Le tri par date de réception ou de publication",
       "Une disposition propre à chaque flux",
       "La vue à l’ouverture : dernière vue, Tous les flux ou Non lus",
       "Marquer comme lu au défilement",
@@ -159,6 +160,7 @@
       "Le nom et le logo de votre instance",
       "Raccourcis clavier personnalisables",
       "Enregistrer sur Instapaper, avec votre propre jeton",
+      "Les consignes de résumé de l’IA, écrites par l’administrateur pour chaque compte",
       "L’interface en dix langues",
       "Les compteurs de Favoris, d’À lire plus tard et des étiquettes : total, non-lus ou les deux"
     ]

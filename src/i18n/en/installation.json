@@ -125,7 +125,7 @@
         "items": [
           "To your FreshRSS server: always, that is what FriRSS is for.",
           "To the articles’ websites: only if full articles are turned on. They are off by default.",
-          "To an AI provider: only if the administrator turns it on. The article’s title and text are sent to it.",
+          "To an AI provider: only if the administrator turns it on. The article’s title and text are sent to it, along with the administrator’s summary instructions if there are any.",
           "To Instapaper: only for a user who connects their own token. When they save an article, its link, without tracking markers, and its title are sent.",
           "To your single sign-on (SSO) provider: only if the administrator turns it on.",
           "Article images are loaded by the browser from their own site, as in any RSS reader."

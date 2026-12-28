@@ -20,7 +20,7 @@
         },
         {
           "title": "Stay on the keyboard",
-          "text": "Open the command palette with ⌘K or Ctrl+K. Navigate feeds and actions with reassignable shortcuts and visible keyboard focus. Press n to jump to the next feed that still has unread articles."
+          "text": "Open the command palette with ⌘K or Ctrl+K. Navigate feeds and actions with reassignable shortcuts and visible keyboard focus. Press n to jump to the next feed that still has unread articles, and Shift+A to mark the whole list as read."
         },
         {
           "title": "Video, when you press play",
@@ -28,7 +28,7 @@
         },
         {
           "title": "Move at your own pace",
-          "text": "Newest first, oldest first, or at random: rediscover articles in your current view. Choose how many articles to draw and how old they can be, then draw again whenever you like."
+          "text": "Newest first, by date received or date published, oldest first, or at random: rediscover articles in your current view. Choose how many articles to draw and how old they can be, then draw again whenever you like."
         }
       ],
       "label": "Reading"
@@ -47,7 +47,7 @@
         },
         {
           "title": "Pick up the thread",
-          "text": "Resume your last feed and filters. On a shared device, each account and server keeps its own data; preferences sync across your devices."
+          "text": "Resume your last feed and filters. The browser address follows the open article: bookmark it to come back to it, signed in to your account. On a shared device, each account and server keeps its own data; preferences sync across your devices."
         }
       ],
       "label": "On the go"
@@ -101,7 +101,7 @@
       "items": [
         {
           "title": "Summaries and translations",
-          "text": "Get a summary above an article, adjust its length, or translate the title and body into one of 28 languages. Switch back to the original at any time."
+          "text": "Get a summary above an article, adjust its length, or translate the title and body into one of 28 languages. Switch back to the original at any time. An administrator can write their own summary instructions (language, length, format, tone) and assign one set to each account."
         },
         {
           "title": "Choose the provider",

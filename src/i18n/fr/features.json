@@ -20,7 +20,7 @@
         },
         {
           "title": "Gardez les mains au clavier",
-          "text": "Ouvrez la palette de commandes avec ⌘K ou Ctrl+K. Parcourez vos flux et actions avec des raccourcis personnalisables et un focus clavier visible. La touche n passe au flux suivant qui a encore des non-lus."
+          "text": "Ouvrez la palette de commandes avec ⌘K ou Ctrl+K. Parcourez vos flux et actions avec des raccourcis personnalisables et un focus clavier visible. La touche n passe au flux suivant qui a encore des non-lus, et Maj+A marque toute la liste comme lue."
         },
         {
           "title": "La vidéo, au clic",
@@ -28,7 +28,7 @@
         },
         {
           "title": "Avancez à votre rythme",
-          "text": "Du plus récent au plus ancien, ou au hasard : redécouvrez les articles de la vue en cours. Réglez le nombre et l’ancienneté des articles du tirage, puis relancez-le quand vous le souhaitez."
+          "text": "Les plus récents d’abord, par date de réception ou de publication, les plus anciens d’abord, ou au hasard : redécouvrez les articles de la vue en cours. Réglez le nombre et l’ancienneté des articles du tirage, puis relancez-le quand vous le souhaitez."
         }
       ],
       "label": "Lecture"
@@ -47,7 +47,7 @@
         },
         {
           "title": "Reprenez le fil",
-          "text": "Retrouvez votre dernier flux et ses filtres. Sur un appareil partagé, chaque compte et chaque serveur conservent leurs propres données ; les préférences se synchronisent entre vos appareils."
+          "text": "Retrouvez votre dernier flux et ses filtres. L’adresse du navigateur suit l’article ouvert : mettez-la en favori pour y revenir, connecté à votre compte. Sur un appareil partagé, chaque compte et chaque serveur conservent leurs propres données ; les préférences se synchronisent entre vos appareils."
         }
       ],
       "label": "En déplacement"
@@ -101,7 +101,7 @@
       "items": [
         {
           "title": "Résumés et traductions",
-          "text": "Affichez un résumé au-dessus d’un article, ajustez sa longueur ou traduisez le titre et le contenu dans l’une des 28 langues proposées. Retrouvez l’original à tout moment."
+          "text": "Affichez un résumé au-dessus d’un article, ajustez sa longueur ou traduisez le titre et le contenu dans l’une des 28 langues proposées. Retrouvez l’original à tout moment. L’administrateur peut écrire ses propres consignes de résumé (langue, longueur, forme, ton) et en attribuer une à chaque compte."
         },
         {
           "title": "Choisissez le fournisseur",
